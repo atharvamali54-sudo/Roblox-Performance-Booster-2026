@@ -4,11 +4,6 @@
 
 **A lightweight, zero-injection Windows utility engineered to maximize frame rates, streamline FastFlags configuration, eliminate micro-stutters, and manage multi-instance Roblox sessions.**
 
-![Status](https://shields.io)
-![Version](https://shields.io)
-![Platform](https://shields.io)
-![License](https://shields.io)
-![Safety](https://shields.io)
 
 ### [📥 Direct Download: RbxTool v1.1 (ZIP Archive)](https://github.com/atharvamali54-sudo/Roblox-Performance-Booster-2026/releases/download/1.1/RobloxTools.1.1.zip)
 
